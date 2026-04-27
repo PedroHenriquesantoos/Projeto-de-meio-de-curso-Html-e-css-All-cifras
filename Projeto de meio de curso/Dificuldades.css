@@ -1,0 +1,132 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #1d18b7, #000000);
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header h2 {
+    font-weight: 300;
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-top: 15px;
+}
+
+header nav {
+    display: flex;
+    justify-content: flex-start;
+    padding-left: 20px;
+    width: 100%;
+}
+
+nav p a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    margin-bottom: 10px;
+    
+}
+
+nav p a:hover {
+    background: white;
+    color: #1d18b7;
+}
+
+
+.all-cifras-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.tabela-cifras {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1e1e1e; /* Fundo levemente cinza para destacar do preto */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabela-cifras thead {
+    background-color: #1d18b7; 
+    color: #ffffff;
+}
+
+.tabela-cifras th {
+    padding: 18px;
+    text-align: left;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.tabela-cifras td {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+    color: #e0e0e0;
+}
+
+.tabela-cifras tbody tr:nth-child(even) {
+    background-color: #252525;
+}
+
+.tabela-cifras tbody tr:hover {
+    background-color: #2d2d2d;
+    transition: 0.3s;
+}
+
+.nivel {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+}
+
+.facil { background-color: #27ae60; }
+.media { background-color: #f39c12; }
+
+.tom-musica {
+    font-weight: bold;
+    color: #4da3ff; /* Azul claro para destacar no fundo escuro */
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background-color: #000;
+    color: #777;
+    font-size: 0.9rem;
+    margin-top: 50px;
+    border-top: 1px solid #333;
+}
